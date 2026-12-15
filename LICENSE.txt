@@ -1,0 +1,18 @@
+Synergy Tool Lectern — Licenza freeware / Freeware license
+© 2026 Renato Vincenti — Synergy Tool (https://synergytool.it)
+
+ITALIANO
+1. Il software è gratuito. Puoi installarlo e usarlo senza costi, per uso personale e professionale (anche durante esibizioni dal vivo), su quanti dispositivi vuoi.
+2. Puoi condividere i file di installazione originali e non modificati, citando la fonte (synergytool.it), a titolo gratuito.
+3. Non è consentito: vendere il software o farlo pagare in qualsiasi forma; modificarlo, decompilarlo o ridistribuirlo modificato; rimuovere o alterare nomi, loghi e marchi Synergy Tool; presentarlo come proprio.
+4. Le donazioni sono libere e facoltative e non danno diritto ad alcuna funzione, licenza o servizio aggiuntivo.
+5. Il software è fornito "così com'è", senza garanzie di alcun tipo. L'autore non è responsabile di danni o perdite di dati derivanti dal suo uso. Si consiglia di conservare copia dei propri file.
+6. I contenuti importati nell'app (testi, accordi, spartiti) restano di proprietà dei rispettivi titolari; l'utente è responsabile del loro uso.
+
+ENGLISH
+1. This software is free. You may install and use it at no cost, for personal and professional use (including live performances), on as many devices as you like.
+2. You may share the original, unmodified installation files free of charge, crediting the source (synergytool.it).
+3. You may not: sell the software or charge for it in any form; modify, decompile or redistribute modified versions; remove or alter Synergy Tool names, logos and trademarks; present it as your own.
+4. Donations are free and optional and grant no additional features, license or service.
+5. The software is provided "as is", without warranty of any kind. The author is not liable for any damage or data loss arising from its use. Keep copies of your own files.
+6. Content imported into the app (lyrics, chords, sheet music) remains the property of its respective owners; the user is responsible for its use.
