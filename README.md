@@ -30,10 +30,9 @@
 
 | Edizione | Funzioni | Dove |
 |---|---|---|
-| **Versione completa gratuita** | Tutte | [synergytool.it](https://synergytool.it) oppure [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest) |
-| **Demo** | Archivio + teleprompter | [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest) |
+| ⭐ **Versione completa gratuita** | Tutte | **[synergytool.it](https://synergytool.it)** — gratis e senza impegno |
+| **Demo** | Archivio brani + teleprompter | [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest) |
 
-Scarica il file **`SynergyToolLectern-<versione>-completa.apk`** (funziona su tutti i dispositivi).
 Requisiti: **Android 8.1 o superiore**, tablet o smartphone.
 
 ### Come installare
@@ -64,7 +63,7 @@ Freeware — uso gratuito, vedi [LICENSE.txt](LICENSE.txt).
 - **Confirm setlist** *(full version)*: saves the final setlist to a text file that stays unchanged even if you edit songs later.
 - **Privacy**: no account, no ads, no data collected. Works without internet.
 
-**Download:** the free full version is on [synergytool.it](https://synergytool.it) and in [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest) (the demo too). Requires **Android 8.1+**.
+**Download:** the **free full version** is available on [synergytool.it](https://synergytool.it), free and with no strings attached. The demo (song library + teleprompter) is in [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest). Requires **Android 8.1+**.
 
 **Install:** download the APK, open it, allow installs from this source the first time, tap **Install**. Future updates install over it and keep your songs.
 
