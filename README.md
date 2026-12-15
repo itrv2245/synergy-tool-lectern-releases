@@ -1,7 +1,17 @@
-# 🎼 Synergy Tool Lectern
+<p align="center">
+  <a href="https://synergytool.it"><img src="synergy-tool-logo.png" alt="Synergy Tool" width="420"></a>
+</p>
 
-**Teleprompter per musicisti — Android, 100% offline, gratuito.**
-Parte della suite gratuita **[Synergy Tool](https://synergytool.it)**.
+<p align="center">
+  <img src="lectern-icon.png" alt="Synergy Tool Lectern" width="128">
+</p>
+
+<h1 align="center">Synergy Tool Lectern</h1>
+
+<p align="center">
+  <b>Teleprompter per musicisti — Android, 100% offline, gratuito.</b><br>
+  Parte della suite gratuita <a href="https://synergytool.it">Synergy Tool</a>.
+</p>
 
 🇬🇧 *English below*
 
