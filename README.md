@@ -4,6 +4,8 @@
 
 <p align="center">
   <img src="lectern-icon.png" alt="Synergy Tool Lectern" width="128">
+  &nbsp;&nbsp;&nbsp;
+  <img src="lectern-lite-icon.png" alt="Synergy Tool Lectern Lite" width="128">
 </p>
 
 <h1 align="center">Synergy Tool Lectern</h1>
@@ -30,8 +32,8 @@
 
 | Edizione | Funzioni | Dove |
 |---|---|---|
-| ⭐ **Versione completa gratuita** | Tutte | **[synergytool.it](https://synergytool.it)** — gratis e senza impegno |
-| **Demo** | Archivio brani + teleprompter | [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest) |
+| ⭐ **Versione completa gratuita** (icona *ST Lectern*) | Tutte | **[synergytool.it/lectern.html](https://synergytool.it/lectern.html)** — gratis e senza impegno |
+| **Lite** (icona *Lectern Lite*) | Archivio brani + teleprompter | [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest) |
 
 Requisiti: **Android 8.1 o superiore**, tablet o smartphone.
 
@@ -39,6 +41,8 @@ Requisiti: **Android 8.1 o superiore**, tablet o smartphone.
 1. Scarica l'APK sul tablet o sul telefono.
 2. Aprilo: la prima volta Android chiede di **consentire l'installazione da questa fonte** → consenti.
 3. Tocca **Installa**. Gli aggiornamenti futuri si installano sopra, senza perdere i tuoi brani.
+
+Hai la vecchia demo? Installa la Lite o la completa sopra, senza disinstallare: i brani restano.
 
 ## ❤️ Supporta il progetto
 
@@ -63,9 +67,9 @@ Freeware — uso gratuito, vedi [LICENSE.txt](LICENSE.txt).
 - **Confirm setlist** *(full version)*: saves the final setlist to a text file that stays unchanged even if you edit songs later.
 - **Privacy**: no account, no ads, no data collected. Works without internet.
 
-**Download:** the **free full version** is available on [synergytool.it](https://synergytool.it), free and with no strings attached. The demo (song library + teleprompter) is in [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest). Requires **Android 8.1+**.
+**Download:** the **free full version** is available on [synergytool.it/lectern.html](https://synergytool.it/lectern.html), free and with no strings attached. The **Lite** edition (song library + teleprompter) is in [Releases](https://github.com/itrv2245/synergy-tool-lectern-releases/releases/latest). Requires **Android 8.1+**.
 
-**Install:** download the APK, open it, allow installs from this source the first time, tap **Install**. Future updates install over it and keep your songs.
+**Install:** download the APK, open it, allow installs from this source the first time, tap **Install**. Future updates install over it and keep your songs. Using the old demo? Install Lite or the full version over it without uninstalling: your songs are kept.
 
 **Support:** free for everyone, no paid features. If you like it, you can buy me a coffee with a free, optional donation: [paypal.me/RenatoSynergyTool](https://paypal.me/RenatoSynergyTool). Donating unlocks nothing extra.
 
